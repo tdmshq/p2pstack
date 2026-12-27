@@ -20,20 +20,20 @@ They're short on purpose. Your AI already knows marketing. These teach it to que
 
 ## The twelve skills
 
-| | Say this | Skill |
-| --- | --- | --- |
-| <img src=".github/images/p2p-mode.png" width="64" alt=""> | "I need ideas" or "where do I start?" | [`p2p-mode`](skills/p2p-mode/SKILL.md) |
-| <img src=".github/images/studio-setup.png" width="64" alt=""> | "Set up my studio" | [`studio-setup`](skills/studio-setup/SKILL.md) |
-| <img src=".github/images/studio-audit.png" width="64" alt=""> | "What's actually wrong with my business?" | [`studio-audit`](skills/studio-audit/SKILL.md) |
-| <img src=".github/images/website-copy.png" width="64" alt=""> | "Nobody inquires from my homepage" | [`website-copy`](skills/website-copy/SKILL.md) |
-| <img src=".github/images/photography-seo.png" width="64" alt=""> | "Why am I not on Google?" | [`photography-seo`](skills/photography-seo/SKILL.md) |
-| <img src=".github/images/market-research.png" width="64" alt=""> | "Should I raise my prices?" | [`market-research`](skills/market-research/SKILL.md) |
-| <img src=".github/images/google-business-profile.png" width="64" alt=""> | "Get me on the map" | [`google-business-profile`](skills/google-business-profile/SKILL.md) |
-| <img src=".github/images/blog-post.png" width="64" alt=""> | "Write a post that beats what's on Google" | [`blog-post`](skills/blog-post/SKILL.md) |
-| <img src=".github/images/follow-up-emails.png" width="64" alt=""> | "They asked the price and ghosted me" | [`follow-up-emails`](skills/follow-up-emails/SKILL.md) |
-| <img src=".github/images/facebook-ads.png" width="64" alt=""> | "Am I ready to run ads?" | [`facebook-ads`](skills/facebook-ads/SKILL.md) |
-| <img src=".github/images/campaign-plan.png" width="64" alt=""> | "I need ten more sessions by March" | [`campaign-plan`](skills/campaign-plan/SKILL.md) |
-| <img src=".github/images/google-ads.png" width="64" alt=""> | "Should I run Google Ads?" | [`google-ads`](skills/google-ads/SKILL.md) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Say this |
+| --- | --- |
+| <img src=".github/images/p2p-mode.png" width="64" alt=""> | **"I need ideas."**<br>[`p2p-mode`](skills/p2p-mode/SKILL.md) |
+| <img src=".github/images/studio-setup.png" width="64" alt=""> | **"Set up my studio"**<br>[`studio-setup`](skills/studio-setup/SKILL.md) |
+| <img src=".github/images/studio-audit.png" width="64" alt=""> | **"What's actually wrong with my business?"**<br>[`studio-audit`](skills/studio-audit/SKILL.md) |
+| <img src=".github/images/website-copy.png" width="64" alt=""> | **"Nobody inquires from my homepage"**<br>[`website-copy`](skills/website-copy/SKILL.md) |
+| <img src=".github/images/photography-seo.png" width="64" alt=""> | **"Why am I not on Google?"**<br>[`photography-seo`](skills/photography-seo/SKILL.md) |
+| <img src=".github/images/market-research.png" width="64" alt=""> | **"Should I raise my prices?"**<br>[`market-research`](skills/market-research/SKILL.md) |
+| <img src=".github/images/google-business-profile.png" width="64" alt=""> | **"Get me on the map"**<br>[`google-business-profile`](skills/google-business-profile/SKILL.md) |
+| <img src=".github/images/blog-post.png" width="64" alt=""> | **"Write a post that beats what's on Google"**<br>[`blog-post`](skills/blog-post/SKILL.md) |
+| <img src=".github/images/follow-up-emails.png" width="64" alt=""> | **"They asked the price and ghosted me"**<br>[`follow-up-emails`](skills/follow-up-emails/SKILL.md) |
+| <img src=".github/images/facebook-ads.png" width="64" alt=""> | **"Am I ready to run ads?"**<br>[`facebook-ads`](skills/facebook-ads/SKILL.md) |
+| <img src=".github/images/campaign-plan.png" width="64" alt=""> | **"I need ten more sessions by March"**<br>[`campaign-plan`](skills/campaign-plan/SKILL.md) |
+| <img src=".github/images/google-ads.png" width="64" alt=""> | **"Should I run Google Ads?"**<br>[`google-ads`](skills/google-ads/SKILL.md) |
 
 They ask questions first. Answer them. Nothing sends, publishes or spends without your yes.
 
@@ -50,7 +50,9 @@ Pick one. Take the whole stack, because every skill leans on `p2p-mode`.
 Paste this into Claude Code, Codex, Cursor or anything that can run commands:
 
 ```
-Install the P2P Stack skills from https://github.com/tdmshq/p2pstack. Read the README first, tell me what you're about to install and where, then install all twelve skills. When you're done, run studio-setup.
+Install the P2P Stack skills from https://github.com/tdmshq/p2pstack
+Read the README first. Tell me what you're about to install and where.
+Then install all twelve skills. When you're done, run studio-setup.
 ```
 
 ### Claude app
