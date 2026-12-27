@@ -67,3 +67,5 @@ What the skills learn is saved in a `studio/` folder on your computer. The AI yo
 ## Credits
 
 Made by [Photography to Profits](https://photographytoprofits.com). The shape comes from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack), and saving business context first comes from Corey Haines' [marketing skills](https://github.com/coreyhaines31/marketingskills). Both are MIT licensed. Neither author is involved in this project.
+
+P2P Stack is [MIT licensed](LICENSE) too. Use it, change it, share it.
