@@ -1,13 +1,13 @@
 {
-  "name": "p2p-stack",
+  "name": "p2pstack",
   "owner": {
     "name": "Photography to Profits"
   },
   "plugins": [
     {
-      "name": "p2p-stack",
+      "name": "p2pstack",
       "source": "./",
-      "description": "Twelve short marketing skills for photographers. Setup, a blunt audit, research, campaigns, website copy, SEO, Google Business Profile, blog posts, ads and follow-up emails."
+      "description": "Twelve short, blunt marketing skills for photographers. Setup, a studio audit, research, campaigns, website copy, SEO, Google Business Profile, blog posts, ads and follow-up emails."
     }
   ],
   "description": "P2P Stack, marketing skills for photographers from Photography to Profits."
