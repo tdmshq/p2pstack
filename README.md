@@ -41,7 +41,7 @@ Pick one. Take the whole stack, because every skill leans on `p2p-mode`.
 
 > Install the P2P Stack skills from https://github.com/tdmshq/p2p-stack. Read the README first, tell me what you're about to install and where, then install all twelve skills. When you're done, run studio-setup.
 
-**Claude app.** Open Customize, then Plugins, Add, Add marketplace, Add from a repository. Enter `tdmshq/p2p-stack` and add P2P Stack.
+**Claude app.** On a computer, open [your Claude plugins](https://claude.ai/customize/plugins). Choose Add, Add marketplace, Add from a repository. Enter `tdmshq/p2p-stack`, then add P2P Stack and start a new chat.
 
 **Claude Code.**
 
