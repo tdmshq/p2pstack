@@ -62,7 +62,7 @@ Menus move. If a step doesn't match, ask your AI where skills or plugins live to
 
 ## Your information
 
-What the skills learn stays in a `studio/` folder on your computer. Keep it private, especially `numbers.md`. We get nothing unless you ask for the website scan, send us a question or book a call.
+What the skills learn is saved in a `studio/` folder on your computer. The AI you use can read it. We can’t. Keep it private, especially `numbers.md`. We get nothing unless you ask for the website scan, send us a question or book a call.
 
 ## Credits
 
