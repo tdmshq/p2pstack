@@ -1,0 +1,33 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=base.css><style>
+body{width:640px;height:600px;background:#d4af37;overflow:hidden;position:relative}
+.ph{position:absolute;left:34px;right:34px;top:92px;bottom:58px;background:#fffdf7;border:3px solid #14130f;overflow:hidden}
+.top{position:absolute;left:0;right:0;top:0;height:92px;background:#14130f;color:#faf6ea;display:flex;align-items:center;padding:0 34px;font:700 22px/1.2 Inter;white-space:pre;z-index:3}
+.m{position:absolute;font:500 18.5px/1.42 Inter;padding:13px 17px;border-radius:18px}
+.in{background:#ebe5d4;left:76px;top:18px;width:372px;border-bottom-left-radius:4px}
+.out{background:#14130f;color:#faf6ea;right:18px;border-bottom-right-radius:4px}
+.av{position:absolute;left:16px;top:46px;width:46px;height:46px;border-radius:50%;background:#d4af37;border:3px solid #14130f;font:800 19px/40px Inter;text-align:center}
+.m p+p{margin-top:9px}.pl{top:112px;padding:8px;width:182px}.pl div{background:#fffdf7;color:#14130f;height:178px;border-radius:11px;padding:12px;text-align:center;font:700 17px "Playfair Display"}
+.st{position:absolute;right:22px;font:600 15px Inter;color:#5a564a}
+.foot{position:absolute;left:36px;bottom:19px;font:600 16px Inter;color:#14130f}
+.gh{position:absolute;width:150px;height:150px}.cur{display:inline-block;width:11px;height:25px;background:#d4af37;margin-left:3px;vertical-align:-5px}
+</style><div class=top><span id=top></span><i class=cur id=cur></i></div>
+<div class=ph><div class=av id=av>K</div><div class="m in">hi how much are newborn pics? im due feb 19, first baby</div>
+<div class="m out pl" id=pl><div>PRICES<svg viewBox="0 0 140 120" width=140 height=120 style="margin-top:6px">${""}</svg></div></div>
+<div class=st id=st style="top:320px"></div>
+<div class="m out" id=re style="top:102px;width:520px;font-size:17.6px;line-height:1.37"><p>Hi Kayla, here are the prices in plain words, since all I sent you was a picture.</p><p>A newborn session is $450. That’s up to three hours in my studio near Dundee, and parents are included. You buy the photos afterward. Most families spend about $900 on those, so about $1,350 altogether.</p><p>You don’t have to wait until the baby is here. I can pencil in February 19 now, and when the baby comes, early or late, we move it. There’s no fee to move it.</p><p>Want me to pencil you in?</p></div></div>
+<svg class=gh id=gh viewBox="40 30 120 150"></svg><div class=foot id=foot></div>
+<script src=draw.js></script><script>
+gh.innerHTML=ART["follow-up-emails"][1].replaceAll(`fill="${WHITE}"`,`fill="${WHITE}" stroke="${INK}" stroke-width="5"`);
+document.querySelector(".pl svg").innerHTML=[0,1,2,3,4,5,6,7,8,9].map(i=>`<path d="M${i%5==0?34:6} ${8+i*12} H${i%5==0?106:88-(i*17%22)}" stroke="${INK}" stroke-width="${i%5==0?4:2}"/>${i%5?`<path d="M112 ${8+i*12} H134" stroke="${INK}" stroke-width=2 />`:""}`).join("");
+const c=x=>Math.max(0,Math.min(1,x)),ease=x=>1-Math.pow(1-c(x),3),ASK="“They asked the price and ghosted me.”";
+window.DUR=17.5;window.render=t=>{const A=t<8.2;const k=c((t-6.2)/1.5)*ASK.length|0;
+if(t<6){top_("You sent a picture of your prices.");}else{top_(ASK.slice(0,k))}cur.style.opacity=t>=6&&t<8.2?1:0;
+pl.style.display=st.style.display=A?"block":"none";pl.style.opacity=1;st.textContent=t<1.8?"Delivered":t<2.8?"Delivered. 1 day ago":t<3.7?"Delivered. 3 days ago":"Delivered. 9 days ago";
+const up=c((t-3.8)/2.2);av.textContent=t<3.8?"K":"";av.style.borderStyle=t<3.8?"solid":"dashed";av.style.background=t<3.8?"#d4af37":"transparent";
+gh.style.opacity=t>=3.8&&t<6.4?1:0;gh.style.left=(60+up*150+Math.sin(up*9)*26)+"px";gh.style.top=(150+(up<.35?0:1)*0+110*c(up*3)-up*0)+"px";gh.style.transform=`scale(${.35+.75*ease(up*2.4)})`;
+if(t>=5.6){gh.style.top=(260-ease((t-5.6)/.8)*560)+"px"}
+if(t>=11.6){const r=ease((t-11.6)/.6);gh.style.opacity=1;gh.style.left='506px';gh.style.top=(600-r*84)+'px';gh.style.transform='scale(.62) rotate(-7deg)';gh.style.transformOrigin='0 0'}else gh.style.transformOrigin='50% 50%';
+re.style.opacity=t>=8.6?1:0;re.style.transform=`translateY(${(1-ease((t-8.6)/.35))*26}px)`;
+foot.textContent=t<8.6?"Then Kayla became a ghost.":"What the skill wrote instead. We made up the studio.";foot.style.opacity=t<3.8?0:t<6.2?1:t<8.6?0:1;};
+function top_(s){document.getElementById("top").textContent=s}render(99);
+</script>

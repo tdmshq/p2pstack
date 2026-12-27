@@ -1,0 +1,24 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=base.css><style>
+body{width:640px;height:600px;background:#faf6ea;overflow:hidden;position:relative}
+.card{position:absolute;left:34px;top:30px;width:560px;border:3px solid #14130f;background:#fffdf7;box-shadow:6px 6px 0 -3px #fffdf7,6px 6px 0 0 #14130f,12px 12px 0 -3px #fffdf7,12px 12px 0 0 #14130f}
+.ask{background:#14130f;color:#faf6ea;font:700 21px/1 Inter;height:62px;display:flex;align-items:center;padding:0 24px;white-space:pre}
+.cur{display:inline-block;width:11px;height:24px;background:#d4af37;margin-left:3px}
+.v{font:700 31px/1.2 "Playfair Display";letter-spacing:-.01em;padding:18px 24px 17px;height:112px}
+.row{border-top:1.5px solid #cbc6b6;display:flex;align-items:center;gap:20px;padding:0 20px 0 24px;height:82px}
+.g{font:700 54px/1 "Playfair Display";width:46px;text-align:center;transform-origin:50% 55%}
+.row b{display:block;font:700 18px/1.35 Inter}.row span{font:500 16.4px/1.35 Inter;color:#4b473d;white-space:nowrap;letter-spacing:-.005em}
+.foot{position:absolute;left:36px;bottom:15px;font:500 16px Inter;color:#4b473d}
+.pencil{position:absolute;overflow:visible}.n{position:absolute;font:400 36px Caveat;color:#d8232a;-webkit-text-stroke:1.5px #d8232a;filter:url(#wax);transform:rotate(-3deg)}
+</style><div class=card><div class=ask><span id=ask></span><i class=cur id=cur></i></div><div class=v id=v>People are writing to you and you are letting them leave.</div><div id=rows></div></div>
+<div class=foot id=foot>A sample audit. We made up the studio.</div><div id=mark></div>
+<script src=draw.js></script><script>
+const ASK="“Audit my studio. Don’t be nice about it.”",R=[["F","Follow-up","Renee asked two questions and you answered neither."],["D","Website","It never says “photographer.” Anywhere."],["D","Numbers","In November, 8 of your 12 possible sessions sat empty."],["C","Google","31 perfect reviews, but the newest is from August."]];
+R[1][2]="It never says “photographer.”";
+rows.innerHTML=R.map(r=>`<div class=row><div class=g>${r[0]}</div><div class=x><b>${r[1]}</b><span>${r[2]}</span></div></div>`).join("");
+mark.innerHTML=`<svg class=pencil style="left:41px;top:206px" width=82 height=86 viewBox="0 0 200 200" preserveAspectRatio=none><defs>${wax}</defs><path id=ring d="${RING}" pathLength=1 fill=none stroke="${RED}" stroke-width=11 stroke-linecap=round stroke-dasharray="1 1" filter="url(#wax)"/></svg><div class=n id=note style="left:246px;top:203px">fix this first</div>`;
+const c=(x)=>Math.max(0,Math.min(1,x)),ease=x=>1-Math.pow(1-c(x),3);
+window.DUR=12.4;window.render=T=>{const t=T<1.4?99:T-1.2;const typed=Math.round(c((t-.4)/1.7)*ASK.length);ask.textContent=ASK.slice(0,typed);cur.style.opacity=t<3&&(typed<ASK.length||Math.floor(t*2.5)%2)?1:0;
+v.style.opacity=t>=3?1:0;document.querySelectorAll(".row").forEach((r,i)=>{const s=3.9+i*.62,k=ease((t-s)/.24);r.style.opacity=t>=s-.01?1:0;const gg=r.querySelector(".g");gg.style.transform=`scale(${1+1.1*(1-k)}) rotate(${-14*(1-k)}deg)`;gg.style.opacity=t>=s?1:0;r.querySelector(".x").style.opacity=t>=s+.16?1:0});
+ring.style.strokeDashoffset=1-c((t-6.7)/.48);ring.style.opacity=t>6.7?1:0;note.style.clipPath=`inset(-10px ${100-c((t-7.25)/.5)*104}% -10px -10px)`;};
+window.HOLD=[0,3.4,3.8,11];render(99);
+</script>
